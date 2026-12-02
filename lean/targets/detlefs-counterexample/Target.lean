@@ -12,4 +12,4 @@ def inResidueSet (n : ℕ) : Prop :=
 def detlefsFourResidueClaim : Prop :=
   ∀ n : ℕ, 0 < n → (isRough13 n ↔ inResidueSet n)
 
-def wishpool_target_prop : Prop := ¬ detlefsFourResidueClaim
+def wishpool_target_prop : Prop := (¬ detlefsFourResidueClaim) ∧ True
