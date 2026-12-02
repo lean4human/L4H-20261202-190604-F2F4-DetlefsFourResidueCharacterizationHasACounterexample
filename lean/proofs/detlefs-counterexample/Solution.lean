@@ -10,7 +10,7 @@ theorem wishpool_solution : wishpool_target_prop := by
     · exact (hp.ne_one hpone).elim
     · subst p
       decide
-  have hresidue : 17 ^ 24 % 2310 = 1681 := by decide
+  have hresidue : 17 ^ 24 % 2310 = 1 := by decide
   have hnotResidue : ¬ inResidueSet 17 := by
     unfold inResidueSet
     rw [hresidue]
