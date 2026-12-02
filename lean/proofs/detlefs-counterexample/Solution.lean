@@ -11,9 +11,8 @@ theorem wishpool_solution : wishpool_target_prop := by
     · exact (hp.ne_one hpone).elim
     · subst p
       decide
-  have hresidue := Detlefs.residue_at_seventeen
   have hnotResidue : ¬ inResidueSet 17 := by
     unfold inResidueSet
-    rw [hresidue]
+    rw [Detlefs.residue_at_seventeen]
     decide
   exact hnotResidue ((hclaim 17 (by decide)).mp hrough)
