@@ -1,4 +1,5 @@
 import Target
+import Detlefs.Arithmetic
 
 -- Proof adapted from the frozen Trureturing theorem credited in README.md.
 theorem wishpool_solution : wishpool_target_prop := by
@@ -10,7 +11,7 @@ theorem wishpool_solution : wishpool_target_prop := by
     · exact (hp.ne_one hpone).elim
     · subst p
       decide
-  have hresidue : 17 ^ 24 % 2310 = 1681 := by decide
+  have hresidue := Detlefs.residue_at_seventeen
   have hnotResidue : ¬ inResidueSet 17 := by
     unfold inResidueSet
     rw [hresidue]
